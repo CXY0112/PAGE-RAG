@@ -1,4 +1,4 @@
-# PAGE-RAG
+# PAGE-RAG: **P**rojection-aware **A**daptive **G**raph-**E**nhanced **R**etrieval-**A**ugmented **G**eneration
 
 [English](README.md) | [中文](README_zh-CN.md)
 
