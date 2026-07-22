@@ -2,11 +2,16 @@
 
 [English](README.md) | [中文](README_zh-CN.md)
 
-Official research code for the accompanying paper:
+Official research code for the accompanying paper. The paper and the related implementation are released through this repository:
 
-> **PAGE-RAG: A Projection-aware Adaptive Graph-Enhanced RAG for Expanding the Quality-Efficiency Frontier**
+> **PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering**
+
+- **Paper:** [arXiv:2607.19301](https://arxiv.org/abs/2607.19301)
+- **Online project:** [AIreader](https://aireader.xzspace.tech)
 
 PAGE-RAG studies long-document GraphRAG under three coupled concerns: answer quality, query efficiency, and knowledge-boundary reliability. A graph extracted from a document is a lossy projection of source text. PAGE-RAG therefore keeps an always-on textual evidence floor, uses a governed graph as a compressed semantic skeleton for retrieval navigation, and makes evidence sufficiency an explicit answer-or-refuse decision.
+
+**AIreader** is a user-facing reading application built on PAGE-RAG. It turns the research method into an interactive long-document reading workflow and is available for online experience at [AIreader](https://aireader.xzspace.tech).
 
 ## Method
 
@@ -87,12 +92,23 @@ pytest -q
 
 The local `data/` directory is intentionally ignored. It may contain private or licensed smoke-test books, but such inputs are not part of this repository or its future code license. See [data/README.md](data/README.md) for the local-data boundary and [data/ultradomain_mix/README.md](data/ultradomain_mix/README.md) for the pinned UltraDomain-Mix source, checksum, and the paper's frozen evaluation protocol.
 
-## Artifact Scope
 
-This repository is the algorithmic artifact for PAGE-RAG. It contains the method implementation, infrastructure adapters, command-line workflows, and core tests. It does not include user-facing applications, source books, populated Neo4j databases, model credentials, benchmark answer files, or third-party baseline implementations.
+## Citation
 
-Use only documents and datasets that you are permitted to process. The accompanying paper, experimental protocol, dataset-access instructions, and frozen results should be released or cited separately.
+If you use PAGE-RAG in your research, please cite:
+
+```bibtex
+@misc{chen2026pageragevidencegroundedadaptivegraph,
+      title={PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering},
+      author={Xingyu Chen and Junxiu An and Jun Guo and Li Wang},
+      year={2026},
+      eprint={2607.19301},
+      archivePrefix={arXiv},
+      primaryClass={cs.IR},
+      url={https://arxiv.org/abs/2607.19301},
+}
+```
 
 ## License
 
-No license is included yet. Select and add a license before making this repository public.
+The PAGE-RAG source code is released under the [Apache License 2.0](LICENSE). This license applies to the original source code in this repository. Datasets, source books, third-party dependencies, model services, and the AIreader application may be subject to their own terms.

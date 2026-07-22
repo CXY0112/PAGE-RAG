@@ -2,11 +2,16 @@
 
 [English](README.md) | [中文](README_zh-CN.md)
 
-本仓库是论文配套的官方研究代码：
+本仓库以论文开源为主线，提供论文配套的官方研究代码，以及从研究方法走向实际应用的相关说明：
 
-> **PAGE-RAG: A Projection-aware Adaptive Graph-Enhanced RAG for Expanding the Quality-Efficiency Frontier**
+> **PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering**
+
+- **论文：** [arXiv:2607.19301](https://arxiv.org/abs/2607.19301)
+- **在线项目：** [AI读](https://aireader.xzspace.tech)
 
 PAGE-RAG 面向长文档 GraphRAG 中相互耦合的三个问题：回答质量、查询效率与知识边界可靠性。由文档自动构建的图谱是原文的有损投影，因此 PAGE-RAG 保持始终在线的文本证据地板，将受治理图结构作为检索导航的压缩语义骨架，并将证据充分性转化为明确的回答或拒答决策。
+
+**AI读** 是一个基于 PAGE-RAG 开发的面向用户的落地项目，将论文中的方法应用于交互式长文档阅读场景。欢迎访问 [aireader.xzspace.tech](https://aireader.xzspace.tech) 进行线上体验。
 
 ## 方法概览
 
@@ -87,12 +92,23 @@ pytest -q
 
 本地 `data/` 目录默认被 Git 忽略，可放置私有或受许可约束的测试书籍，但这些输入不属于本仓库或未来代码许可证的一部分。请阅读 [data/README.md](data/README.md) 了解本地数据边界；UltraDomain-Mix 的固定来源、校验值和论文冻结评测口径见 [data/ultradomain_mix/README.md](data/ultradomain_mix/README.md)。
 
-## Artifact 范围
 
-本仓库是 PAGE-RAG 的算法研究 artifact，包含方法实现、基础设施适配、命令行工作流和核心测试；不包含用户应用、原始书籍、已填充的 Neo4j 数据库、模型凭据、基准答案文件或第三方基线实现。
+## 引用
 
-请仅处理你有权使用的文档与数据集。论文、实验协议、数据集获取说明和冻结结果应另行发布或引用。
+如果 PAGE-RAG 对你的研究有帮助，请引用：
+
+```bibtex
+@misc{chen2026pageragevidencegroundedadaptivegraph,
+      title={PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering},
+      author={Xingyu Chen and Junxiu An and Jun Guo and Li Wang},
+      year={2026},
+      eprint={2607.19301},
+      archivePrefix={arXiv},
+      primaryClass={cs.IR},
+      url={https://arxiv.org/abs/2607.19301},
+}
+```
 
 ## 许可证
 
-当前尚未包含许可证。将本仓库公开前，请根据开源策略选择并添加许可证文件。
+PAGE-RAG 源代码采用 [Apache License 2.0](LICENSE) 发布。本许可证适用于本仓库中的原创源代码；数据集、原始书籍、第三方依赖、模型服务以及 AI读 应用可能分别受其自身条款约束。
