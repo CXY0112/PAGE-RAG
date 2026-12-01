@@ -108,4 +108,4 @@ If you use PAGE-RAG in your research, please cite:
 
 ## License
 
-The PAGE-RAG source code is released under the [Apache License 2.0](LICENSE). This license applies to the original source code in this repository. Datasets, source books, third-party dependencies, model services, and the AIreader application may be subject to their own terms.
+The PAGE-RAG source code is released under the [Apache License 2.0](LICENSE). This license applies to the original source code in this repository. Datasets, source books, third-party dependencies, model services may be subject to their own terms.
