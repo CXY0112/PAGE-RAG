@@ -7,11 +7,8 @@ Official research code for the accompanying paper. The paper and the related imp
 > **PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering**
 
 - **Paper:** [arXiv:2607.19301](https://arxiv.org/abs/2607.19301)
-- **Online project:** [AIreader](https://aireader.xzspace.tech)
 
 PAGE-RAG studies long-document GraphRAG under three coupled concerns: answer quality, query efficiency, and knowledge-boundary reliability. A graph extracted from a document is a lossy projection of source text. PAGE-RAG therefore keeps an always-on textual evidence floor, uses a governed graph as a compressed semantic skeleton for retrieval navigation, and makes evidence sufficiency an explicit answer-or-refuse decision.
-
-**AIreader** is a user-facing reading application built on PAGE-RAG. It turns the research method into an interactive long-document reading workflow and is available for online experience at [AIreader](https://aireader.xzspace.tech).
 
 ## Method
 
