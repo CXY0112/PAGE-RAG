@@ -7,11 +7,8 @@
 > **PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering**
 
 - **论文：** [arXiv:2607.19301](https://arxiv.org/abs/2607.19301)
-- **在线项目：** [AI读](https://aireader.xzspace.tech)
 
 PAGE-RAG 面向长文档 GraphRAG 中相互耦合的三个问题：回答质量、查询效率与知识边界可靠性。由文档自动构建的图谱是原文的有损投影，因此 PAGE-RAG 保持始终在线的文本证据地板，将受治理图结构作为检索导航的压缩语义骨架，并将证据充分性转化为明确的回答或拒答决策。
-
-**AI读** 是一个基于 PAGE-RAG 开发的面向用户的落地项目，将论文中的方法应用于交互式长文档阅读场景。欢迎访问 [aireader.xzspace.tech](https://aireader.xzspace.tech) 进行线上体验。
 
 ## 方法概览
 
